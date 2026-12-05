@@ -11,14 +11,14 @@ import os
 from pathlib import Path
 
 PLAN = """\
-FIVE-MINUTE DESK RESET - one routine a day, no equipment, at 10:30 and again at 15:30 if you can.
-Mon: Neck rolls x4 each way (1 min), chin tucks x8, look at something far for 20 seconds, breathe in 4, out 6, x5.
-Tue: Shoulder shrugs, hold 5 sec x5, chest opener against the door frame 20 sec x2, blink hard x10, slow breaths x5.
-Wed: Seated back twist 20 sec each side, wrist circles x8, palm-press 10 sec x3, eyes closed 30 sec, box breathing 4-4-4-4 x4.
-Thu: Stand and sit x8 slow, calf raises x12, look far 20 sec, roll shoulders back x8, breathe in 4, out 6, x5.
-Fri: Side bends 20 sec each side, finger spreads x10, neck half-circles x4, eye rest 30 sec, one deep sigh x3.
-Sat: Walk to water and back, stretch arms overhead 20 sec, ankle circles x8, look far, breathe easy 1 min.
-Sun: Rest day - just stand, look out of a window for one minute, and breathe.
+5-MINUTE DESK RESET - 7 days, no equipment, at your desk. Stop if anything hurts; gentle beats strong.
+Day 1 (mid-morning) NECK + SHOULDERS: ear to shoulder, hold 15 sec, x2 each side; 10 shoulder rolls each way; 10 chin tucks. 3 min.
+Day 2 (before lunch) EYES: look far away 20 sec, eyes closed 20 sec, x3; blink hard x10; cover closed eyes with warm palms 30 sec. 2 min.
+Day 3 (mid-afternoon) BACK + CHEST: seated twist, hold the chair back, 20 sec each side; clasp hands behind back, lift gently, hold 15 sec x3. 3 min.
+Day 4 (mid-morning) WRISTS + HANDS: prayer press, hold 15 sec x3; fists, then spread fingers wide, x10; shake hands out 10 sec. 2 min.
+Day 5 (before lunch) STAND + WALK: stand, walk to the farthest tap and back; calf raises holding the desk edge, 15 reps. 4 min.
+Day 6 (any quiet moment) BREATHING: sit tall; in 4 counts, hold 4, out 6; 6 rounds, shoulders drop on each out-breath. 3 min.
+Day 7 (rest day) REPEAT your favourite day at half pace, or simply stand at a window and breathe for five minutes.
 """
 
 
